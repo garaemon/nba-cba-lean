@@ -74,3 +74,5 @@ import NbaCba.ArticleXXIII.OffSeasonEvents
 import NbaCba.ArticleXXIV.NoTrade
 import NbaCba.ArticleXXV.DeferredCompensation
 import NbaCba.ArticleXXVII.SetOff
+import NbaCba.ArticleVII.BasketballRelatedIncome
+import NbaCba.ArticleVII.BriContentAmortization

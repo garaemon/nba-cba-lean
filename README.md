@@ -179,8 +179,8 @@ The review files hold the full list with reasons.
 
 ## Build
 
-The repository does not include the CBA PDF. To regenerate the Markdown,
-download the July 2023 CBA PDF from <https://nbpa.com/cba> and save it as
+The repository includes neither the CBA PDF nor its Markdown conversion.
+Download the July 2023 CBA PDF from <https://nbpa.com/cba> and save it as
 `nba_cba.pdf` at the repository root.
 
 Build the project and test the PDF converter with these commands:
@@ -190,7 +190,8 @@ lake build
 uv run --no-project --with pytest pytest -q scripts
 ```
 
-Regenerate `docs/nba_cba.md` from the PDF with this command:
+Generate `docs/nba_cba.md` from the PDF with this command. The line numbers
+in the findings and reviews refer to this generated file:
 
 ```sh
 uv run scripts/convert_cba_to_markdown.py nba_cba.pdf docs/nba_cba.md
@@ -201,7 +202,6 @@ uv run scripts/convert_cba_to_markdown.py nba_cba.pdf docs/nba_cba.md
 The Lean modules, scripts, and findings are released under the MIT License.
 See [`LICENSE`](LICENSE).
 
-The MIT License does not cover the CBA text. [`docs/nba_cba.md`](docs/nba_cba.md) reproduces the
-2023 NBA Collective Bargaining Agreement, whose rights belong to the NBA and
-the National Basketball Players Association. This project is not affiliated
-with either.
+The MIT License does not cover the CBA text. The rights to the 2023 NBA
+Collective Bargaining Agreement belong to the NBA and the National Basketball
+Players Association. This project is not affiliated with either.

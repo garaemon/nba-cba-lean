@@ -8,8 +8,9 @@ This project formalizes the July 2023 NBA Collective Bargaining Agreement
 - `nba_cba.pdf` is the authoritative text. The repository does not include
   it; download the July 2023 CBA PDF from <https://nbpa.com/cba> and place
   it at the repository root.
-- `docs/nba_cba.md` is the Markdown conversion. Tables in it can be broken;
-  check numbers against the PDF.
+- `docs/nba_cba.md` is the Markdown conversion. The repository does not
+  include it either; generate it with `scripts/convert_cba_to_markdown.py`.
+  Tables in it can be broken; check numbers against the PDF.
 
 ## Layout
 

@@ -3,3 +3,4 @@ __pycache__/
 .ruff_cache/
 /.lake
 /nba_cba.pdf
+/docs/nba_cba.md

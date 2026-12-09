@@ -37,3 +37,10 @@ import NbaCba.ArticleXXXIX.Termination
 import NbaCba.ArticleXXXIX.FinancialTriggers
 import NbaCba.ArticleXXXIX.ForceMajeure
 import NbaCba.ArticleXLI.WorkAssignments
+import NbaCba.ArticleXXIX.RosterSize
+import NbaCba.ArticleXXIX.LeagueHonors
+import NbaCba.ArticleXXIX.OwnershipAndFines
+import NbaCba.ArticleXXX.NoStrikeNoLockout
+import NbaCba.ArticleXXXI.DisciplineRouting
+import NbaCba.ArticleXXXI.Deadlines
+import NbaCba.ArticleXXXI.ArbitratorSelection

@@ -60,3 +60,9 @@ import NbaCba.ArticleXIV.AntiCollusion
 import NbaCba.ArticleXV.Certifications
 import NbaCba.ArticleXVIII.TravelAndFacilities
 import NbaCba.ArticleXIX.UnionSecurity
+import NbaCba.ArticleVI.Suspensions
+import NbaCba.ArticleVI.Discipline
+import NbaCba.ArticleVI.GamingAndCannabis
+import NbaCba.ArticleIX.ContractLength
+import NbaCba.ArticleX.Eligibility
+import NbaCba.ArticleX.DraftRights

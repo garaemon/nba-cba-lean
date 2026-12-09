@@ -28,3 +28,7 @@ import NbaCba.ArticleXXII.PartialWaiver
 import NbaCba.ArticleXXII.MedicalCare
 import NbaCba.ArticleXXII.Wearables
 import NbaCba.ArticleXXII.DraftCombine
+import NbaCba.ArticleXXXIII.Substances
+import NbaCba.ArticleXXXIII.Consequences
+import NbaCba.ArticleXXXIII.Treatment
+import NbaCba.ArticleXXXIII.Reinstatement

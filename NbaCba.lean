@@ -66,3 +66,11 @@ import NbaCba.ArticleVI.GamingAndCannabis
 import NbaCba.ArticleIX.ContractLength
 import NbaCba.ArticleX.Eligibility
 import NbaCba.ArticleX.DraftRights
+import NbaCba.ArticleXX.TrainingCamp
+import NbaCba.ArticleXX.InSeasonTournament
+import NbaCba.ArticleXX.DaysOff
+import NbaCba.ArticleXXI.AllStar
+import NbaCba.ArticleXXIII.OffSeasonEvents
+import NbaCba.ArticleXXIV.NoTrade
+import NbaCba.ArticleXXV.DeferredCompensation
+import NbaCba.ArticleXXVII.SetOff

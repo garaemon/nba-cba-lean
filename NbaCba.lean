@@ -78,3 +78,8 @@ import NbaCba.ArticleVII.BasketballRelatedIncome
 import NbaCba.ArticleVII.BriContentAmortization
 import NbaCba.ArticleII.AllowableAmendments
 import NbaCba.ArticleII.CompensationProtection
+import NbaCba.ArticleII.Promotional
+import NbaCba.ArticleII.TenDayContracts
+import NbaCba.ArticleII.TwoWayContracts
+import NbaCba.ArticleII.Bonuses
+import NbaCba.ArticleII.GeneralRules

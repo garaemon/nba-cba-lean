@@ -178,6 +178,10 @@ The review files hold the full list with reasons.
 
 ## Build
 
+The repository does not include the CBA PDF. To regenerate the Markdown,
+download the July 2023 CBA PDF from the NBPA and save it as `nba_cba.pdf` at
+the repository root.
+
 Build the project and test the PDF converter with these commands:
 
 ```sh

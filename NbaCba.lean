@@ -76,3 +76,5 @@ import NbaCba.ArticleXXV.DeferredCompensation
 import NbaCba.ArticleXXVII.SetOff
 import NbaCba.ArticleVII.BasketballRelatedIncome
 import NbaCba.ArticleVII.BriContentAmortization
+import NbaCba.ArticleII.AllowableAmendments
+import NbaCba.ArticleII.CompensationProtection

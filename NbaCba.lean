@@ -44,3 +44,11 @@ import NbaCba.ArticleXXX.NoStrikeNoLockout
 import NbaCba.ArticleXXXI.DisciplineRouting
 import NbaCba.ArticleXXXI.Deadlines
 import NbaCba.ArticleXXXI.ArbitratorSelection
+import NbaCba.ArticleXXXII.Jurisdiction
+import NbaCba.ArticleXXXII.Procedure
+import NbaCba.ArticleXXXII.InterimAudit
+import NbaCba.ArticleXXXIV.Recognition
+import NbaCba.ArticleXXXVI.PlayerAgents
+import NbaCba.ArticleXXXVII.Appearances
+import NbaCba.ArticleXXXVII.Content
+import NbaCba.ArticleXXXVIII.Interpretation

@@ -91,3 +91,8 @@ import NbaCba.Exhibits.AuditExhibits
 import NbaCba.ArticleVII.DesignatedShare
 import NbaCba.ArticleVII.Escrow
 import NbaCba.ArticleVII.Accounting
+import NbaCba.ArticleI.Definitions
+import NbaCba.ArticleI.TermUsage
+import NbaCba.ArticleI.DesignatedVeteran
+import NbaCba.ArticleXI.NegotiationTiming
+import NbaCba.ArticleXI.WithholdingServices

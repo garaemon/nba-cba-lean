@@ -52,3 +52,11 @@ import NbaCba.ArticleXXXVI.PlayerAgents
 import NbaCba.ArticleXXXVII.Appearances
 import NbaCba.ArticleXXXVII.Content
 import NbaCba.ArticleXXXVIII.Interpretation
+import NbaCba.ArticleXII.Calendar
+import NbaCba.ArticleXII.OptionClauses
+import NbaCba.ArticleXII.ExercisePeriod
+import NbaCba.ArticleXIII.Circumvention
+import NbaCba.ArticleXIV.AntiCollusion
+import NbaCba.ArticleXV.Certifications
+import NbaCba.ArticleXVIII.TravelAndFacilities
+import NbaCba.ArticleXIX.UnionSecurity

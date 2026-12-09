@@ -13,3 +13,5 @@ import NbaCba.CrossChecks.SalaryCapReferences
 import NbaCba.ArticleVII.Salary
 import NbaCba.ArticleVII.TeamSalary
 import NbaCba.ArticleVIII.RookieScale
+import NbaCba.ArticleXI.QualifyingOffer
+import NbaCba.ArticleXI.RestrictedFreeAgency

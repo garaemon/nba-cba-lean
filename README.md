@@ -2,6 +2,7 @@
 
 A Lean 4 formalization of the July 2023 NBA Collective Bargaining Agreement
 (CBA), built to find contradictions, gaps, and drafting errors in the text.
+The NBPA publishes the CBA at <https://nbpa.com/cba>.
 
 See `CLAUDE.md` for the layout and conventions. Each area records its
 findings in `docs/findings/`.
@@ -179,8 +180,8 @@ The review files hold the full list with reasons.
 ## Build
 
 The repository does not include the CBA PDF. To regenerate the Markdown,
-download the July 2023 CBA PDF from the NBPA and save it as `nba_cba.pdf` at
-the repository root.
+download the July 2023 CBA PDF from <https://nbpa.com/cba> and save it as
+`nba_cba.pdf` at the repository root.
 
 Build the project and test the PDF converter with these commands:
 

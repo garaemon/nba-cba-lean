@@ -194,3 +194,13 @@ Regenerate `docs/nba_cba.md` from the PDF with this command:
 ```sh
 uv run scripts/convert_cba_to_markdown.py nba_cba.pdf docs/nba_cba.md
 ```
+
+## License
+
+The Lean modules, scripts, and findings are released under the MIT License.
+See `LICENSE`.
+
+The MIT License does not cover the CBA text. `docs/nba_cba.md` reproduces the
+2023 NBA Collective Bargaining Agreement, whose rights belong to the NBA and
+the National Basketball Players Association. This project is not affiliated
+with either.

@@ -23,3 +23,8 @@ import NbaCba.ArticleIV.AdditionalBenefits
 import NbaCba.ArticleIV.CanadianResidents
 import NbaCba.ArticleIV.BenefitAccounting
 import NbaCba.ArticleV.MilitaryDuty
+import NbaCba.ArticleXXII.FitnessToPlay
+import NbaCba.ArticleXXII.PartialWaiver
+import NbaCba.ArticleXXII.MedicalCare
+import NbaCba.ArticleXXII.Wearables
+import NbaCba.ArticleXXII.DraftCombine

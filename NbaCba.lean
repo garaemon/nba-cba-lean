@@ -6,3 +6,5 @@ import NbaCba.ArticleVII.TradeRules
 import NbaCba.ArticleVII.CapLevels
 import NbaCba.ArticleVII.Tax
 import NbaCba.ArticleVII.ContractStructure
+import NbaCba.ArticleII.MinimumSalary
+import NbaCba.ArticleII.MaximumSalary

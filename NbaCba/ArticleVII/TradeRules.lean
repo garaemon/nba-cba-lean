@@ -87,7 +87,7 @@ theorem expandedTpe_cushionReductionNeverApplies
   cases reading <;>
   · simp only [passesOwnCurrentYearTest, isRelievedIn, isRowFThroughJ,
       Bool.and_false, fitsUnder, getApplicableApronTier, ApronLevels.levelOf,
-      decide_eq_true_eq, dollars_le_iff] at permitted
+      decide_eq_true_eq, Dollars.le_iff_amount] at permitted
     simp [computeCushion, permitted]
 
 /-- Under the literal reading of §2(e)(5), the same holds for the Transition
@@ -102,7 +102,7 @@ theorem transitionTpe_cushionReductionDeadUnderLiteralReading
       .acquireWithTransitionTpe apronAfter = true) :
     computeCushion levels apronAfter = standardCushion := by
   simp only [passesOwnCurrentYearTest, fitsUnder, getApplicableApronTier,
-    ApronLevels.levelOf, decide_eq_true_eq, dollars_le_iff] at permitted
+    ApronLevels.levelOf, decide_eq_true_eq, Dollars.le_iff_amount] at permitted
   simp [computeCushion, permitted]
 
 /-- Under the Example 5 reading, the reduction does apply to Example 5's trade.

@@ -16,14 +16,6 @@ namespace NbaCba.ArticleI.FreeAgent
 
 open NbaCba
 
--- Art. I §1(t), §1(yy)
-/-- The means by which a player moved to a Team. -/
-inductive TeamChangeMeans where
-  | trade
-  | waiverClaim
-  | signing
-  deriving DecidableEq, Repr
-
 -- Art. I §1(ooo)
 /-- Places a move inside a Season or in the offseason that precedes it.
 

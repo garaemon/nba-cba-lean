@@ -19,12 +19,6 @@ namespace NbaCba.ArticleII.MinimumSalary
 open NbaCba
 
 -- Art. I §1(iiii)
-/-- The number of Years of Service credited to a player. -/
-structure YearsOfService where
-  count : Nat
-  deriving DecidableEq, Repr
-
--- Art. I §1(iiii)
 /-- The facts about one Season that decide whether it earns a Year of Service.
 
 The record omits the Restricted Free Agent and disapproved-contract

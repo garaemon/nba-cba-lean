@@ -35,6 +35,14 @@ instance (left right : Dollars) : Decidable (left ≤ right) :=
 instance (left right : Dollars) : Decidable (left < right) :=
   inferInstanceAs (Decidable (left.amount < right.amount))
 
+/-- Reduces an order on `Dollars` to the order on the whole-dollar amounts. -/
+theorem le_iff_amount (left right : Dollars) :
+    left ≤ right ↔ left.amount ≤ right.amount := Iff.rfl
+
+/-- Reduces a strict order on `Dollars` to the order on the whole-dollar amounts. -/
+theorem lt_iff_amount (left right : Dollars) :
+    left < right ↔ left.amount < right.amount := Iff.rfl
+
 /-- Returns the larger of two amounts. -/
 def max (left right : Dollars) : Dollars := ⟨Nat.max left.amount right.amount⟩
 
@@ -66,11 +74,20 @@ def applyFloor (ratio : Ratio) (money : Dollars) : Dollars :=
 def le (left right : Ratio) : Prop :=
   left.numerator * right.denominator ≤ right.numerator * left.denominator
 
+/-- Compares two ratios strictly by cross-multiplication. -/
+def lt (left right : Ratio) : Prop :=
+  left.numerator * right.denominator < right.numerator * left.denominator
+
 instance : LE Ratio := ⟨le⟩
+instance : LT Ratio := ⟨lt⟩
 
 instance (left right : Ratio) : Decidable (left ≤ right) :=
   inferInstanceAs (Decidable (left.numerator * right.denominator
     ≤ right.numerator * left.denominator))
+
+instance (left right : Ratio) : Decidable (left < right) :=
+  inferInstanceAs (Decidable (left.numerator * right.denominator
+    < right.numerator * left.denominator))
 
 end Ratio
 
@@ -112,5 +129,39 @@ inductive ContractKind where
   | twoWay
   | rookieScale
   deriving DecidableEq, Repr
+
+-- Art. I §1(iiii)
+/-- The number of Years of Service credited to a player. -/
+structure YearsOfService where
+  count : Nat
+  deriving DecidableEq, Repr
+
+-- Art. I §1(t), §1(yy); Art. VII §8
+/-- The means by which a player moved to a Team. -/
+inductive TeamChangeMeans where
+  | trade
+  | waiverClaim
+  | signing
+  deriving DecidableEq, Repr
+
+-- Art. VII §2(a)(1), §2(a)(4)
+/-- The five league-wide amounts that Art. VII §2(a) fixes for a Salary Cap Year. -/
+structure LeagueLevels where
+  minimumTeamSalary : Dollars
+  salaryCap : Dollars
+  taxLevel : Dollars
+  firstApronLevel : Dollars
+  secondApronLevel : Dollars
+  deriving DecidableEq, Repr
+
+/-- Holds when Minimum Team Salary < Salary Cap < Tax Level < First Apron < Second Apron. -/
+def LeagueLevels.IsStrictlyOrdered (levels : LeagueLevels) : Prop :=
+  levels.minimumTeamSalary.amount < levels.salaryCap.amount ∧
+  levels.salaryCap.amount < levels.taxLevel.amount ∧
+  levels.taxLevel.amount < levels.firstApronLevel.amount ∧
+  levels.firstApronLevel.amount < levels.secondApronLevel.amount
+
+instance (levels : LeagueLevels) : Decidable levels.IsStrictlyOrdered :=
+  inferInstanceAs (Decidable (_ ∧ _ ∧ _ ∧ _))
 
 end NbaCba

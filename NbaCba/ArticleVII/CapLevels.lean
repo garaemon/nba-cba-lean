@@ -15,32 +15,6 @@ namespace NbaCba.ArticleVII.CapLevels
 
 open NbaCba
 
-theorem dollarsLtIff (left right : Dollars) : left < right ↔ left.amount < right.amount :=
-  Iff.rfl
-
-theorem dollarsLeIff (left right : Dollars) : left ≤ right ↔ left.amount ≤ right.amount :=
-  Iff.rfl
-
-/-- The five league-wide amounts that Art. VII §2(a) fixes for a Salary Cap Year. -/
--- Art. VII §2(a)(1), §2(a)(4)
-structure CapLevels where
-  minimumTeamSalary : Dollars
-  salaryCap : Dollars
-  taxLevel : Dollars
-  firstApronLevel : Dollars
-  secondApronLevel : Dollars
-  deriving DecidableEq, Repr
-
-/-- Holds when Minimum Team Salary < Salary Cap < Tax Level < First Apron < Second Apron. -/
-def CapLevels.IsStrictlyOrdered (levels : CapLevels) : Prop :=
-  levels.minimumTeamSalary.amount < levels.salaryCap.amount ∧
-  levels.salaryCap.amount < levels.taxLevel.amount ∧
-  levels.taxLevel.amount < levels.firstApronLevel.amount ∧
-  levels.firstApronLevel.amount < levels.secondApronLevel.amount
-
-instance (levels : CapLevels) : Decidable levels.IsStrictlyOrdered :=
-  inferInstanceAs (Decidable (_ ∧ _ ∧ _ ∧ _))
-
 /-! ## §2(a)(1): the Salary Cap -/
 
 /-- Inputs to the Salary Cap formula of Art. VII §2(a)(1). -/
@@ -233,7 +207,7 @@ theorem formulaLevelsOrderedForLaterYear (cap2022 cap2023 capOfYear : Dollars)
       capOfYear < computeTaxLevel capOfYear ∧
       (scaleApronFrom2023 firstApron2023 cap2023 capOfYear).amount
         ≤ (scaleApronFrom2023 secondApron2023 cap2023 capOfYear).amount := by
-  simp only [dollarsLtIff, computeMinimumTeamSalary, computeTaxLevel, scaleApronFrom2023]
+  simp only [Dollars.lt_iff_amount, computeMinimumTeamSalary, computeTaxLevel, scaleApronFrom2023]
   refine ⟨by omega, by omega, ?_⟩
   exact Nat.div_le_div_right (Nat.mul_le_mul_right _ (Nat.le_of_lt apronAnchorsOrdered))
 
@@ -281,7 +255,7 @@ apply to it and it is left unlimited here.
 -/
 -- Art. VII §2(a)(1)-(6)
 def computeLevels2023 (reading : AnchorReading) (legacy : LegacyLevels2022)
-    (formulaCap2023 : Dollars) : CapLevels :=
+    (formulaCap2023 : Dollars) : LeagueLevels :=
   let formulaTax := computeTaxLevel formulaCap2023
   let taxInForce := limitToPriorYear legacy.taxLevel formulaTax
   let taxForAprons := match reading with
@@ -310,7 +284,7 @@ def computeApronAnchors (reading : AnchorReading) (legacy : LegacyLevels2022)
 /-- Returns the 2024-25 levels in force, with no §2(a)(5) adjustment. -/
 -- Art. VII §2(a)(1)-(6)
 def computeLevels2024 (reading : AnchorReading) (legacy : LegacyLevels2022)
-    (formulaCap2023 formulaCap2024 : Dollars) : CapLevels :=
+    (formulaCap2023 formulaCap2024 : Dollars) : LeagueLevels :=
   let prior := computeLevels2023 reading legacy formulaCap2023
   let anchors := computeApronAnchors reading legacy formulaCap2023
   { minimumTeamSalary :=

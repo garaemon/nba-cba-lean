@@ -23,20 +23,16 @@ inductive ApronTier where
   | second
   deriving DecidableEq, Repr
 
-/-- Reduces an order on `Dollars` to the order on the whole-dollar amounts. -/
-theorem dollars_le_iff (left right : Dollars) :
-    left ≤ right ↔ left.amount ≤ right.amount := Iff.rfl
-
-/-- Reduces a strict order on `Dollars` to the order on the amounts. -/
-theorem dollars_lt_iff (left right : Dollars) :
-    left < right ↔ left.amount < right.amount := Iff.rfl
-
 /-- The First and Second Apron Levels of one Salary Cap Year. -/
 -- Art. VII §2(a)(4)(iii)
 structure ApronLevels where
   firstApron : Dollars
   secondApron : Dollars
   deriving Repr
+
+/-- Returns the two apron levels out of the five league-wide levels. -/
+def ApronLevels.ofLeagueLevels (levels : LeagueLevels) : ApronLevels :=
+  ⟨levels.firstApronLevel, levels.secondApronLevel⟩
 
 /-- Returns the dollar level of an apron tier. -/
 def ApronLevels.levelOf (levels : ApronLevels) : ApronTier → Dollars

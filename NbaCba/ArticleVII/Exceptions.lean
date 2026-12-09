@@ -77,9 +77,9 @@ theorem deemedTaxpayerMle_neverMeetsProviso (reading : TransitionReliefReading)
   · simp only [permitsRestrictedTransaction, passesOwnCurrentYearTest,
       isRelievedIn, isRowFThroughJ, fitsUnder, getApplicableApronTier,
       ApronLevels.levelOf, Bool.and_false, Bool.and_eq_true,
-      decide_eq_true_eq, dollars_le_iff] at passedRowB
+      decide_eq_true_eq, Dollars.le_iff_amount] at passedRowB
     simp only [meetsTaxpayerMleProviso, decide_eq_false_iff_not,
-      dollars_lt_iff]
+      Dollars.lt_iff_amount]
     omega
 
 /-! ## Consistency checks that found no defect -/
@@ -95,8 +95,8 @@ theorem midLevelApronTests_partition (levels : ApronLevels)
       (decide (apronAfter ≤ levels.firstApron) &&
         meetsTaxpayerMleProviso levels apronAfter) = false := by
   simp only [meetsTaxpayerMleProviso, Bool.or_eq_true, Bool.and_eq_false_iff,
-    decide_eq_true_eq, decide_eq_false_iff_not, dollars_le_iff,
-    dollars_lt_iff]
+    decide_eq_true_eq, decide_eq_false_iff_not, Dollars.le_iff_amount,
+    Dollars.lt_iff_amount]
   omega
 
 /-- The rows that a Taxpayer Mid-Level signing bars in 2024-25 and later. -/
@@ -133,7 +133,7 @@ theorem taxpayerMle_excludesRowsAThroughF_inEitherOrder
         List.map_cons, List.map_nil, List.all_cons, List.all_nil,
         getApplicableApronTier, fitsUnder, ApronLevels.levelOf]
       simp only [Bool.and_eq_false_iff, decide_eq_false_iff_not,
-        dollars_le_iff, dollars_lt_iff]
+        Dollars.le_iff_amount, Dollars.lt_iff_amount]
       omega
     · simp [permitsRestrictedTransaction, isBlockedAfterTaxpayerMle, laterYear]
 

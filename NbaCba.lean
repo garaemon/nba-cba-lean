@@ -15,3 +15,11 @@ import NbaCba.ArticleVII.TeamSalary
 import NbaCba.ArticleVIII.RookieScale
 import NbaCba.ArticleXI.QualifyingOffer
 import NbaCba.ArticleXI.RestrictedFreeAgency
+import NbaCba.ArticleIII.PlayerExpenses
+import NbaCba.ArticleIV.Pension
+import NbaCba.ArticleIV.HealthAndWelfare
+import NbaCba.ArticleIV.PostCareerIncome
+import NbaCba.ArticleIV.AdditionalBenefits
+import NbaCba.ArticleIV.CanadianResidents
+import NbaCba.ArticleIV.BenefitAccounting
+import NbaCba.ArticleV.MilitaryDuty

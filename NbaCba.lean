@@ -12,3 +12,4 @@ import NbaCba.CrossChecks.LevelsAndAprons
 import NbaCba.CrossChecks.SalaryCapReferences
 import NbaCba.ArticleVII.Salary
 import NbaCba.ArticleVII.TeamSalary
+import NbaCba.ArticleVIII.RookieScale

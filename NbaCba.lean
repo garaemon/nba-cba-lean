@@ -83,3 +83,8 @@ import NbaCba.ArticleII.TenDayContracts
 import NbaCba.ArticleII.TwoWayContracts
 import NbaCba.ArticleII.Bonuses
 import NbaCba.ArticleII.GeneralRules
+import NbaCba.Exhibits.UniformPlayerContract
+import NbaCba.Exhibits.UpcTermination
+import NbaCba.Exhibits.ContractExhibits
+import NbaCba.Exhibits.DomesticViolencePolicy
+import NbaCba.Exhibits.AuditExhibits

@@ -1,0 +1,6 @@
+name = "NbaCba"
+version = "0.1.0"
+defaultTargets = ["NbaCba"]
+
+[[lean_lib]]
+name = "NbaCba"

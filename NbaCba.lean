@@ -32,3 +32,8 @@ import NbaCba.ArticleXXXIII.Substances
 import NbaCba.ArticleXXXIII.Consequences
 import NbaCba.ArticleXXXIII.Treatment
 import NbaCba.ArticleXXXIII.Reinstatement
+import NbaCba.ArticleXLII.TimePeriods
+import NbaCba.ArticleXXXIX.Termination
+import NbaCba.ArticleXXXIX.FinancialTriggers
+import NbaCba.ArticleXXXIX.ForceMajeure
+import NbaCba.ArticleXLI.WorkAssignments

@@ -88,3 +88,6 @@ import NbaCba.Exhibits.UpcTermination
 import NbaCba.Exhibits.ContractExhibits
 import NbaCba.Exhibits.DomesticViolencePolicy
 import NbaCba.Exhibits.AuditExhibits
+import NbaCba.ArticleVII.DesignatedShare
+import NbaCba.ArticleVII.Escrow
+import NbaCba.ArticleVII.Accounting

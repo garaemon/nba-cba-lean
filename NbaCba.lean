@@ -8,3 +8,5 @@ import NbaCba.ArticleVII.Tax
 import NbaCba.ArticleVII.ContractStructure
 import NbaCba.ArticleII.MinimumSalary
 import NbaCba.ArticleII.MaximumSalary
+import NbaCba.CrossChecks.LevelsAndAprons
+import NbaCba.CrossChecks.SalaryCapReferences

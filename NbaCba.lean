@@ -10,3 +10,5 @@ import NbaCba.ArticleII.MinimumSalary
 import NbaCba.ArticleII.MaximumSalary
 import NbaCba.CrossChecks.LevelsAndAprons
 import NbaCba.CrossChecks.SalaryCapReferences
+import NbaCba.ArticleVII.Salary
+import NbaCba.ArticleVII.TeamSalary
